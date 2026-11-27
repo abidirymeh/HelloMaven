@@ -4,6 +4,6 @@ package tn.enis.calcul;
 public class MainCalcul {
     public static void main (String [] args) {
         CalculMetier cm = new CalculMetier();
-        System.out.println(cm.addition(7,10));
+        System.out.println(cm.addition(8,10));
     }
 }
